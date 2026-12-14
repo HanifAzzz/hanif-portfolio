@@ -150,7 +150,7 @@ export default function Home() {
             H<span>.</span>
           </span>
           <span>
-            hanif<span className="muted">.dev</span>
+            Hanif Arifandi Zulfikar<span className="muted">.dev</span>
           </span>
         </a>
 
@@ -290,7 +290,7 @@ export default function Home() {
               <div className="code-line indent">
                 name:{" "}
                 <span className="code-green">
-                  "Hanif Arifandi Zulfikar"
+                  &quot;Hanif Arifandi Zulfikar&quot;
                 </span>
                 ,
               </div>
@@ -313,7 +313,7 @@ export default function Home() {
               <div className="code-line">{"}"}</div>
 
               <div className="code-comment">
-                // Always learning something new.
+                {"// Always learning something new."}
               </div>
             </div>
 
