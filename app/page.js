@@ -134,6 +134,9 @@ export default function Home() {
     setMenuOpen(false);
   };
 
+  const gmailLink =
+    "https://mail.google.com/mail/?view=cm&fs=1&to=Hanifzulfikar450@gmail.com";
+
   return (
     <main>
       <div className="ambient ambient-one" />
@@ -241,7 +244,7 @@ export default function Home() {
             </a>
 
             <a
-              href="https://mail.google.com/mail/?view=cm&fs=1&to=Hanifzulfikar450@gmail.com"
+              href={gmailLink}
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Email"
@@ -298,7 +301,7 @@ export default function Home() {
               <div className="code-line indent">
                 role:{" "}
                 <span className="code-yellow">
-                  "Computer Engineering"
+                  &quot;Computer Engineering&quot;
                 </span>
                 ,
               </div>
@@ -306,7 +309,7 @@ export default function Home() {
               <div className="code-line indent">
                 passion:{" "}
                 <span className="code-green">
-                  "Building Digital Things"
+                  &quot;Building Digital Things&quot;
                 </span>
               </div>
 
@@ -587,7 +590,9 @@ export default function Home() {
 
           <a
             className="button button-primary contact-button"
-            href="mailto:email@example.com"
+            href={gmailLink}
+            target="_blank"
+            rel="noopener noreferrer"
           >
             Kirim Email <Mail size={17} />
           </a>
